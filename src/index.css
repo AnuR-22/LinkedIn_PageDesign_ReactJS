@@ -1,0 +1,16 @@
+
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.menuText{
+    transition: background-color 0.3s ease;
+}
+.menuText  typography:hover{
+   background-color: rgba(242, 233, 233, 0.6);
+    color:green;
+    text-decoration:underline;           
+        
+}
